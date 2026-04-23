@@ -1,0 +1,81 @@
+.series-wrapper {
+  max-width: 1140px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.series-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  padding: 0.75rem 1rem;
+  background-color: #48b6c7;
+  color: #ffffff;
+  font-size: 1.75rem;
+  font-weight: 500;
+}
+
+.series-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  background-color: #111111;
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 0.2rem;
+}
+
+.series-table tbody tr {
+  cursor: pointer;
+}
+
+.series-table th {
+  font-weight: 700;
+}
+
+.series-name {
+  padding: 0;
+  border: none;
+  background: none;
+  color: #0d6efd;
+  text-align: left;
+}
+
+.series-name:hover {
+  text-decoration: underline;
+}
+
+.average-box {
+  padding: 0.85rem 1rem;
+  border: 1px solid #dee2e6;
+  border-top: 0;
+  font-size: 1.2rem;
+}
+
+.series-card {
+  overflow: hidden;
+}
+
+.series-card img {
+  height: 26rem;
+  object-fit: cover;
+}
+
+.series-card .card-title {
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.series-card .card-text {
+  line-height: 1.5;
+}
+
+@media (max-width: 991px) {
+  .series-card img {
+    height: auto;
+  }
+}

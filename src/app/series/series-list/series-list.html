@@ -1,0 +1,61 @@
+<div class="series-wrapper">
+  <div class="series-header">
+    <span class="series-logo">TV</span>
+    <span>TV Series</span>
+  </div>
+
+  <div class="row g-4 align-items-start">
+    <div class="col-lg-7">
+      <table class="table table-striped series-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Channel</th>
+            <th>Seasons</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr
+            *ngFor="let serie of series"
+            (click)="onSelected(serie)"
+            [class.table-active]="selectedSerie?.id === serie.id"
+          >
+            <td>{{ serie.id }}</td>
+            <td>
+              <button type="button" class="series-name">
+                {{ serie.name }}
+              </button>
+            </td>
+            <td>{{ serie.channel }}</td>
+            <td>{{ serie.seasons }}</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="average-box">Seasons average: {{ averageSeasons }}</div>
+    </div>
+
+    <div class="col-lg-5" *ngIf="selectedSerie">
+      <div class="card series-card">
+        <img
+          [src]="selectedSerie.poster"
+          [alt]="selectedSerie.name"
+          class="card-img-top"
+        />
+        <div class="card-body">
+          <h5 class="card-title">{{ selectedSerie.name }}</h5>
+          <p class="card-text">{{ selectedSerie.description }}</p>
+          <a
+            [href]="selectedSerie.webpage"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="card-link"
+          >
+            More information
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
